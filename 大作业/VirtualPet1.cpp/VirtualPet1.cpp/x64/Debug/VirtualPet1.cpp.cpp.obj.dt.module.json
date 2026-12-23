@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "VirtualPet1.cpp\\x64\\Debug\\VirtualPet1.cpp.obj",
+            "outputs": [
+                "VirtualPet1.cpp\\x64\\Debug\\VirtualPet1.cpp.cpp.obj.dt.module.json",
+                "VirtualPet1.cpp\\x64\\Debug\\VirtualPet1.cpp.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

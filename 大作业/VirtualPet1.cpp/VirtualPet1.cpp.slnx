@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="VirtualPet1.cpp.vcxproj" Id="9f8d2244-eeb7-4018-b4d4-ba8631ad6ee2" />
+</Solution>

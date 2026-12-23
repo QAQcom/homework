@@ -1,0 +1,2 @@
+﻿  VirtualPet1.cpp.cpp
+LINK : fatal error LNK1168: 无法打开 D:\C++\VS\VirtualPet1.cpp\x64\Debug\VirtualPet1.cpp.exe 进行写入(错误代码: 32)
